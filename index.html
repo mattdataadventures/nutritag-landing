@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>食品營養標示計算工具｜配方試算與台灣營養標示輸出｜NutriTag</title>
-  <meta name="description" content="NutriTag 協助台灣食品業者用原料重量與配方比例快速試算營養成分，預覽台灣常見營養標示格式。Free 免費試算，Pro 可輸出營養標示圖片。">
+  <meta name="description" content="NutriTag 協助台灣食品業者用原料重量與配方比例快速試算營養成分、預覽台灣營養標示，並以糖、鈉、飽和脂肪進行紅黃綠風險輔助。每月 3 次免費試算，另有單品、5 件包與 Pro 正式輸出方案。">
   <link rel="canonical" href="https://nutri-tag.com/">
   <meta property="og:title" content="食品營養標示計算工具｜配方試算與台灣營養標示輸出｜NutriTag">
-  <meta property="og:description" content="用實際配方快速試算營養成分，預覽台灣常見營養標示格式，降低 Excel 重算與版本混亂。">
+  <meta property="og:description" content="用實際配方快速試算營養成分、預覽營養標示與新品紅黃綠風險；需要正式 PNG 時，再選單品、5 件包或 Pro。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nutri-tag.com/">
   <meta property="og:image" content="https://nutri-tag.com/hero-demo_pro.jpg">
@@ -340,11 +340,14 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .steps-grid,
     .outcome-grid,
-    .resource-grid,
-    .pricing-grid {
+    .resource-grid {
       grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .steps-grid,
+    .pricing-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
     }
 
     .faq-grid {
@@ -483,6 +486,193 @@
       background: linear-gradient(180deg, #ffffff, #f4faf7);
     }
 
+    .pricing-grid .card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .pricing-grid .button {
+      width: 100%;
+      margin-top: auto;
+    }
+
+    .plan-kicker {
+      color: var(--green);
+      font-size: 0.82rem;
+      font-weight: 900;
+    }
+
+    .plan-list {
+      display: grid;
+      gap: 9px;
+      margin: 16px 0 22px;
+    }
+
+    .plan-list li {
+      position: relative;
+      margin-top: 0;
+      padding-left: 19px;
+      font-size: 0.92rem;
+    }
+
+    .plan-list li::before {
+      position: absolute;
+      left: 0;
+      color: var(--green);
+      content: "✓";
+      font-weight: 900;
+    }
+
+    .plan-featured {
+      border-color: rgba(15, 107, 77, 0.55);
+      box-shadow: 0 18px 42px rgba(15, 107, 77, 0.13);
+    }
+
+    .risk-check {
+      background: #ffffff;
+    }
+
+    .risk-layout {
+      display: grid;
+      gap: 30px;
+    }
+
+    .threshold-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .threshold-card {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+    }
+
+    .threshold-card h3 {
+      padding: 18px 20px;
+      text-align: center;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .threshold-scroll {
+      overflow-x: auto;
+    }
+
+    .threshold-table {
+      width: 100%;
+      min-width: 560px;
+      border-collapse: collapse;
+      text-align: center;
+    }
+
+    .threshold-table th,
+    .threshold-table td {
+      padding: 12px 10px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      white-space: nowrap;
+    }
+
+    .threshold-table tr:last-child td { border-bottom: 0; }
+    .threshold-table th:last-child,
+    .threshold-table td:last-child { border-right: 0; }
+    .threshold-table th { color: #111827; font-weight: 900; }
+    .threshold-table td:first-child { color: var(--green-deep); font-weight: 900; }
+
+    .threshold-green { background: #00b85a; }
+    .threshold-yellow { background: #fff200; }
+    .threshold-red { background: #ff1717; }
+
+    .fop-example {
+      display: grid;
+      grid-template-columns: minmax(0, 0.72fr) minmax(540px, 1.28fr);
+      gap: 30px;
+      align-items: center;
+      border-radius: var(--radius);
+      background: #edf4ff;
+      padding: 28px;
+    }
+
+    .fop-example-copy h3 { font-size: 1.5rem; }
+
+    .fop-example-copy p {
+      margin-top: 12px;
+      color: var(--muted);
+    }
+
+    .fop-badge-wrap {
+      display: grid;
+      gap: 10px;
+    }
+
+    .fop-basis {
+      color: #111827;
+      font-size: 1.1rem;
+      font-weight: 900;
+    }
+
+    .fop-badges {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .fop-badge {
+      position: relative;
+      min-height: 190px;
+      display: grid;
+      grid-template-rows: 1fr auto;
+      overflow: hidden;
+      border: 3px solid currentColor;
+      border-radius: 30px 30px 48% 48% / 30px 30px 26% 26%;
+      color: #111827;
+      background: var(--white);
+    }
+
+    .fop-badge.is-green {
+      border-color: #00bf63;
+      background: #00bf63;
+    }
+
+    .fop-badge-main {
+      display: grid;
+      place-content: center;
+      gap: 8px;
+      padding: 18px 8px 12px;
+      text-align: center;
+      font-weight: 900;
+    }
+
+    .fop-badge-name { font-size: 1rem; }
+    .fop-badge-value { font-size: 1.1rem; }
+
+    .fop-badge-dv {
+      min-height: 58px;
+      display: grid;
+      place-content: center;
+      border-radius: 50% 50% 0 0 / 70% 70% 0 0;
+      background: var(--white);
+      font-size: 1.15rem;
+      font-weight: 900;
+    }
+
+    .fop-reference {
+      color: #334155;
+      font-size: 0.82rem;
+      line-height: 1.55;
+    }
+
+    .risk-note {
+      margin-top: 18px;
+      border-left: 5px solid var(--amber);
+      padding: 12px 14px;
+      color: var(--muted);
+      background: #fffaf0;
+      font-size: 0.92rem;
+    }
+
     .price {
       margin-top: 16px;
       color: var(--green-deep);
@@ -547,9 +737,9 @@
       .nav-links a:not(.button) { display: none; }
       .hero-grid,
       .trust-row,
-      .sample-grid {
-        grid-template-columns: 1fr;
-      }
+      .sample-grid,
+      .risk-layout,
+      .fop-example { grid-template-columns: 1fr; }
       .proof-list,
       .steps-grid,
       .outcome-grid,
@@ -558,6 +748,8 @@
       .pricing-grid {
         grid-template-columns: 1fr;
       }
+      .threshold-grid { grid-template-columns: 1fr; }
+      .fop-example { padding: 20px; }
       .product-panel img { height: 460px; }
     }
 
@@ -633,6 +825,12 @@
       }
       .card { padding: 20px; }
       .product-panel img { height: 380px; }
+      .fop-example { padding: 16px; }
+      .fop-badges {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .fop-badge { min-height: 168px; }
+      .threshold-card h3 { padding: 16px; }
       .panel-caption {
         left: 14px;
         right: 14px;
@@ -678,9 +876,11 @@
         "name": "NutriTag",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Web",
-        "description": "食品營養標示計算工具，可用原料重量與配方比例試算營養成分並預覽台灣常見標示格式。",
+        "description": "食品營養標示計算工具，可用原料重量與配方比例試算營養成分、預覽台灣常見標示格式，並輔助檢查糖、鈉與飽和脂肪的紅黃綠風險。",
         "offers": [
           { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "TWD" },
+          { "@type": "Offer", "name": "單品正式輸出", "price": "149", "priceCurrency": "TWD" },
+          { "@type": "Offer", "name": "5 件輸出包", "price": "399", "priceCurrency": "TWD" },
           { "@type": "Offer", "name": "Pro", "price": "599", "priceCurrency": "TWD", "priceSpecification": { "@type": "UnitPriceSpecification", "billingDuration": "P1M" } }
         ]
       },
@@ -698,7 +898,7 @@
             "name": "NutriTag 輸出的圖片可以交給設計師使用嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。Pro 方案可輸出營養標示圖片，適合交給設計師排版、包裝設計與內部確認；正式販售前仍應依產品屬性確認法規與通路要求。"
+              "text": "可以。單品正式輸出、5 件輸出包與 Pro 方案皆可下載營養標示 PNG，適合交給設計師排版、包裝設計與內部確認；正式販售前仍應依產品屬性確認法規與通路要求。"
             }
           },
           {
@@ -713,8 +913,13 @@
           },
           {
             "@type": "Question",
-            "name": "Free 和 Pro 差在哪裡？",
-            "acceptedAnswer": { "@type": "Answer", "text": "Free 每月可免費試算 3 次，適合先確認流程與標示預覽；Pro 適合需要頻繁試算、下載營養標示圖片，並交給設計或內部確認的食品業者。" }
+            "name": "Free、單品、5 件包和 Pro 差在哪裡？",
+            "acceptedAnswer": { "@type": "Answer", "text": "Free 每月可免費試算 3 次；單品正式輸出提供 1 個產品額度；5 件輸出包提供 5 個產品額度；Pro 月訂閱則提供無限試算與正式輸出。" }
+          },
+          {
+            "@type": "Question",
+            "name": "紅黃綠營養風險檢查可以取代正式法規判定嗎？",
+            "acceptedAnswer": { "@type": "Answer", "text": "不可以。主管機關目前草擬方向分為固體食品每 100 公克與液體食品每 100 毫升兩套門檻；NutriTag 現階段以固體食品門檻提供糖、鈉與飽和脂肪的上市前輔助提示，不取代檢驗、法規判定或專業審查。" }
           },
           {
             "@type": "Question",
@@ -740,6 +945,8 @@
       <div class="nav-links">
         <a href="#trust">資料與隱私</a>
         <a href="#how-it-works">使用流程</a>
+        <a href="#nutrition-risk">紅黃綠輔助</a>
+        <a href="#pricing">方案價格</a>
         <a href="#sample-output">輸出範例</a>
         <a href="#faq">FAQ</a>
         <a class="button primary" href="https://app.nutri-tag.com">免費試算</a>
@@ -756,7 +963,7 @@
             用實際配方，
             <span>快速整理營養標示</span>
           </h1>
-          <p>輸入原料重量與配方比例，NutriTag 協助試算營養成分，並預覽台灣常見營養標示格式。<br>Free 方案每月可免費試算 3 次，不用刷卡；需要交給設計或內部確認時，再升級 Pro 下載圖片。</p>
+          <p>輸入原料重量與配方比例，NutriTag 協助試算營養成分、預覽台灣常見營養標示，並快速檢查糖、鈉與飽和脂肪的紅黃綠風險。<br>每月可免費試算 3 次；需要正式 PNG 時，再選單品、5 件輸出包或 Pro。</p>
           <div class="hero-actions section-cta">
             <a class="button primary" href="https://app.nutri-tag.com">用我的配方試算看看</a>
             <a class="button secondary" href="#sample-output">先看輸出範例</a>
@@ -764,11 +971,11 @@
           <ul class="proof-list" aria-label="NutriTag 使用承諾">
             <li>配方不公開，僅供你的帳號試算使用</li>
             <li>每月 3 次免費試算，不用刷卡</li>
-            <li>Pro 可下載營養標示 PNG 圖片，方便交給設計與內部確認</li>
+            <li>正式輸出可選單品、5 件包或 Pro，不必為偶爾使用而綁定訂閱</li>
           </ul>
         </div>
         <div class="product-panel" aria-label="NutriTag 產品畫面預覽">
-          <img src="hero-demo_pro.jpg" alt="NutriTag 食品營養標示試算與標籤預覽畫面">
+          <img src="hero-demo.jpg" alt="NutriTag 食品營養標示試算與標籤預覽畫面">
           <p class="panel-caption">從配方試算到標籤預覽，讓研發、包裝與上架前確認使用同一份資料。</p>
         </div>
       </div>
@@ -780,7 +987,8 @@
         <ul class="trust-pills">
           <li class="trust-pill">資料來源可使用 TFDA 食品營養成分資料庫，也可新增自訂原料。</li>
           <li class="trust-pill">標示格式依台灣包裝食品常見營養標示版型設計。</li>
-          <li class="trust-pill">可以放心輸入實際配方，資料僅供你的帳號試算與輸出使用。</li>
+          <li class="trust-pill">依目前食品正面營養資訊草擬方向，輔助檢查糖、鈉與飽和脂肪風險。</li>
+          <li class="trust-pill">配方不公開；單品與 5 件包僅保留原料名稱與分類，不保存重量或比例。</li>
           <li class="trust-pill">特殊宣稱、高風險產品或大型通路需求，建議搭配第三方檢驗或專業確認。</li>
         </ul>
       </div>
@@ -838,7 +1046,7 @@
 
           <article class="card after">
             <h3>使用 NutriTag：預覽結果更容易確認</h3>
-            <p>系統將試算結果整理成台灣常見營養標示格式，Pro 可輸出圖片，方便設計與內部確認。</p>
+            <p>系統將試算結果整理成台灣常見營養標示格式；需要正式 PNG 時，可選單品、5 件包或 Pro。</p>
           </article>
         </div>
       </div>
@@ -847,8 +1055,8 @@
     <section id="how-it-works" aria-labelledby="steps-title">
       <div class="container">
         <div class="section-head">
-          <h2 id="steps-title">從配方到標示預覽，只要三步</h2>
-          <p>不用從空白 Excel 開始整理。建立產品、輸入原料重量，NutriTag 就能協助你試算營養成分並預覽標示結果。</p>
+          <h2 id="steps-title">從配方到正式標示，四步完成</h2>
+          <p>不用從空白 Excel 開始整理。先加入原料與重量，接著試算、檢查風險，再依需求預覽或正式輸出。</p>
         </div>
         <div class="steps-grid">
           <article class="card">
@@ -860,13 +1068,103 @@
             <p>NutriTag 會依配方重量換算熱量、蛋白質、脂肪、碳水化合物、鈉等常見營養項目。</p>
           </article>
           <article class="card">
-            <h3>3. 預覽或輸出營養標示</h3>
-            <p>先確認標示格式與內容，Pro 可下載營養標示 PNG 圖片，方便包裝設計、內部討論與上架前確認。</p>
+            <h3>3. 檢查新品營養風險</h3>
+            <p>以固體食品每 100 公克的糖、鈉與飽和脂肪，快速查看目前草擬方向下的紅黃綠區間。</p>
+          </article>
+          <article class="card">
+            <h3>4. 預覽或正式輸出</h3>
+            <p>先免費確認內容；需要 PNG 時，再選單品、5 件包或 Pro，交給包裝設計與內部確認。</p>
           </article>
         </div>
         <div class="hero-actions section-cta-simple">
           <a class="button primary" href="https://app.nutri-tag.com">免費開始配方試算</a>
         </div>
+      </div>
+    </section>
+
+    <section class="risk-check" id="nutrition-risk" aria-labelledby="risk-title">
+      <div class="container risk-layout">
+        <div class="section-head">
+          <p class="eyebrow">食品正面營養資訊草擬方向</p>
+          <h2 id="risk-title">糖、鈉、飽和脂肪，以紅黃綠三色快速辨識</h2>
+          <p>食藥署與健康署於 2026 年 4 月 10 日公布目前草擬方向，以每 100 公克固體食品或每 100 毫升液體食品為基準，針對糖、鈉及飽和脂肪採三色分級。綠色代表含量較低、黃色介於中間、紅色代表含量較高。</p>
+        </div>
+
+        <div class="threshold-grid" aria-label="食品正面營養資訊紅黃綠草擬門檻">
+          <article class="threshold-card">
+            <h3>固體（半固體）食品｜每 100 公克</h3>
+            <div class="threshold-scroll">
+              <table class="threshold-table">
+                <thead>
+                  <tr>
+                    <th scope="col">營養素</th>
+                    <th class="threshold-green" scope="col">綠色（低）</th>
+                    <th class="threshold-yellow" scope="col">黃色（中）</th>
+                    <th class="threshold-red" scope="col">紅色（高）</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>飽和脂肪</td><td>&lt; 1.5 公克</td><td>1.5 - 4.5 公克</td><td>≥ 4.5 公克</td></tr>
+                  <tr><td>糖</td><td>&lt; 5 公克</td><td>5 - 15 公克</td><td>≥ 15 公克</td></tr>
+                  <tr><td>鈉</td><td>&lt; 120 毫克</td><td>120 - 500 毫克</td><td>≥ 500 毫克</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="threshold-card">
+            <h3>液體食品｜每 100 毫升</h3>
+            <div class="threshold-scroll">
+              <table class="threshold-table">
+                <thead>
+                  <tr>
+                    <th scope="col">營養素</th>
+                    <th class="threshold-green" scope="col">綠色（低）</th>
+                    <th class="threshold-yellow" scope="col">黃色（中）</th>
+                    <th class="threshold-red" scope="col">紅色（高）</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>飽和脂肪</td><td>&lt; 0.75 公克</td><td>0.75 - 2.25 公克</td><td>≥ 2.25 公克</td></tr>
+                  <tr><td>糖</td><td>&lt; 2.5 公克</td><td>2.5 - 7.5 公克</td><td>≥ 7.5 公克</td></tr>
+                  <tr><td>鈉</td><td>&lt; 120 毫克</td><td>120 - 250 毫克</td><td>≥ 250 毫克</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+
+        <div class="fop-example" aria-label="食品正面營養資訊液體食品綠色標示範例">
+          <div class="fop-example-copy">
+            <p class="eyebrow">官方圖示結構示意</p>
+            <h3>正面即可看到含量與每日參考值百分比</h3>
+            <p>官方範例將熱量獨立顯示，飽和脂肪、糖與鈉則依各自含量套用綠、黃或紅色。下方百分比為每日參考值百分比。</p>
+          </div>
+          <div class="fop-badge-wrap">
+            <div class="fop-basis">每 100 毫升</div>
+            <div class="fop-badges">
+              <div class="fop-badge">
+                <div class="fop-badge-main"><span class="fop-badge-name">熱量</span><span class="fop-badge-value">5.9 大卡</span></div>
+                <div class="fop-badge-dv">0.3%</div>
+              </div>
+              <div class="fop-badge is-green">
+                <div class="fop-badge-main"><span class="fop-badge-name">飽和脂肪</span><span class="fop-badge-value">0.0 公克</span></div>
+                <div class="fop-badge-dv">0.0%</div>
+              </div>
+              <div class="fop-badge is-green">
+                <div class="fop-badge-main"><span class="fop-badge-name">糖</span><span class="fop-badge-value">0.0 公克</span></div>
+                <div class="fop-badge-dv">0.0%</div>
+              </div>
+              <div class="fop-badge is-green">
+                <div class="fop-badge-main"><span class="fop-badge-name">鈉</span><span class="fop-badge-value">13 毫克</span></div>
+                <div class="fop-badge-dv">0.7%</div>
+              </div>
+            </div>
+            <p class="fop-reference">每日參考值（4 歲以上族群）：熱量 2,000 大卡、飽和脂肪 18 公克、鈉 2,000 毫克；糖尚未訂定，以 60 公克為計算基準。</p>
+          </div>
+        </div>
+
+        <p class="risk-note"><strong>NutriTag 現階段的紅黃綠輔助以固體食品每 100 公克門檻試算。</strong>此功能用於新品上市前風險檢查，不取代正式法規判定、產品檢驗或專業審查。上述制度仍為草擬指引，實際標示方式與生效時間應以主管機關最新公告為準。</p>
       </div>
     </section>
 
@@ -879,8 +1177,8 @@
           </div>
           <ul class="outcome-list">
             <li>一份可預覽的台灣常見營養標示格式。</li>
-            <li>一組可回頭修改、重新試算的產品配方紀錄。</li>
-            <li>Pro 可下載營養標示 PNG 圖片，方便交給設計師排版。</li>
+            <li>糖、鈉與飽和脂肪的紅黃綠風險輔助提示。</li>
+            <li>單品、5 件包與 Pro 皆可下載正式 PNG，方便交給設計師排版。</li>
             <li>一套更容易和研發、包裝、工廠與通路確認的標示版本。</li>
           </ul>
                 </div>
@@ -912,30 +1210,63 @@
       </div>
     </section>
 
-    <section class="pricing" aria-labelledby="pricing-title">
+    <section class="pricing" id="pricing" aria-labelledby="pricing-title">
       <div class="container">
         <div class="section-head">
-          <h2 id="pricing-title">先免費試算，再決定是否需要輸出標示圖片</h2>
-          <p>你可以先用 Free 方案確認流程與試算結果。如果需要交給設計、包裝或內部確認，再升級 Pro 下載營養標示圖片。</p>
+          <h2 id="pricing-title">先免費試算，正式輸出再選適合的方式</h2>
+          <p>偶爾做一件產品，不需要被月訂閱綁住；經常開發新品，也有不限次數的 Pro。正式 PNG 下載啟用時才會使用產品額度。</p>
         </div>
         <div class="pricing-grid">
           <article class="card">
-            <h3>Free</h3>
+            <p class="plan-kicker">先確認流程</p>
+            <h3>Free 免費試算</h3>
             <p class="price">NT$0 <small>/ 月</small></p>
-            <p>適合先確認流程、格式與試算結果。每月可免費試算 3 次，不用刷卡。</p>
-            <a class="button primary" href="https://app.nutri-tag.com" style="margin-top: 18px;">免費開始配方試算</a>
+            <p>適合先確認資料、計算流程與標示預覽。</p>
+            <ul class="plan-list">
+              <li>每月 3 次免費試算</li>
+              <li>可查看營養標示預覽</li>
+              <li>可查看紅黃綠風險輔助</li>
+            </ul>
+            <a class="button secondary" href="https://app.nutri-tag.com">免費開始試算</a>
           </article>
           <article class="card">
-            <h3>Pro</h3>
+            <p class="plan-kicker">偶爾完成一件產品</p>
+            <h3>單品正式輸出</h3>
+            <p class="price">NT$149 <small>/ 件</small></p>
+            <p>取得 1 個產品正式輸出額度，不必訂閱。</p>
+            <ul class="plan-list">
+              <li>啟用正式 PNG 時使用 1 點</li>
+              <li>啟用後 7 天可多次修改標示</li>
+              <li>7 天內可重複下載產品標籤</li>
+            </ul>
+            <a class="button primary" href="https://app.nutri-tag.com">選擇單品輸出</a>
+          </article>
+          <article class="card plan-featured">
+            <p class="plan-kicker">少量新品更划算</p>
+            <h3>5 件輸出包</h3>
+            <p class="price">NT$399</p>
+            <p>取得 5 個產品正式輸出額度，適合工作室與小型品牌。</p>
+            <ul class="plan-list">
+              <li>30 天內可分次啟用 5 個產品</li>
+              <li>每個產品啟用後保留 7 天</li>
+              <li>服務內容與單品正式輸出相同</li>
+            </ul>
+            <a class="button primary" href="https://app.nutri-tag.com">選擇 5 件輸出包</a>
+          </article>
+          <article class="card">
+            <p class="plan-kicker">經常開發新品</p>
+            <h3>Pro 月訂閱</h3>
             <p class="price">NT$599 <small>/ 月</small></p>
-            <p>適合需要下載營養標示圖片，交給設計、包裝或內部確認的食品業者。</p>
-            <a class="button coral" href="https://app.nutri-tag.com" style="margin-top: 18px;">升級 Pro 下載圖片</a>
-          </article>
-          <article class="card">
-            <h3>適合誰使用</h3>
-            <p>烘焙工作室、甜點品牌、小型食品品牌、食品研發團隊，以及需要頻繁調整配方和標示版本的業者。</p>
+            <p>適合需要持續研發、試算與產出正式標籤的食品業者。</p>
+            <ul class="plan-list">
+              <li>無限試算配方</li>
+              <li>無限正式 PNG 輸出</li>
+              <li>可使用過敏原警語</li>
+            </ul>
+            <a class="button coral" href="https://app.nutri-tag.com">升級 Pro</a>
           </article>
         </div>
+        <p class="risk-note">單品與 5 件包只保存用來辨認產品的原料名稱與分類，不保存重量、比例或營養微調值；重新載入產品時需再次輸入這些資料。</p>
       </div>
     </section>
 
@@ -965,7 +1296,7 @@
           </article>
           <article class="card">
             <h3>NutriTag 輸出的圖片可以交給設計師使用嗎？</h3>
-            <p>可以。Pro 方案可輸出營養標示圖片，適合交給設計師排版、包裝設計與內部確認；正式販售前仍應依產品屬性確認法規與通路要求。</p>
+            <p>可以。單品正式輸出、5 件輸出包與 Pro 都可下載營養標示 PNG，適合交給設計師排版、包裝設計與內部確認；正式販售前仍應依產品屬性確認法規與通路要求。</p>
           </article>
           <article class="card">
             <h3>原料資料來源是什麼？</h3>
@@ -976,8 +1307,16 @@
             <p>配方僅供你的帳號試算與標示輸出使用，NutriTag 不會公開或提供第三方使用。</p>
           </article>
           <article class="card">
-            <h3>Free 和 Pro 差在哪裡？</h3>
-            <p>Free 每月可免費試算 3 次，適合先確認流程與標示預覽；Pro 適合需要頻繁試算、下載營養標示圖片，並交給設計或內部確認的食品業者。</p>
+            <h3>Free、單品、5 件包和 Pro 差在哪裡？</h3>
+            <p>Free 每月可免費試算 3 次；單品提供 1 個正式輸出額度；5 件包提供 5 個產品額度；Pro 則適合需要無限試算與正式輸出的使用者。</p>
+          </article>
+          <article class="card">
+            <h3>單品或 5 件包啟用後，可以再修改嗎？</h3>
+            <p>可以。產品啟用後 7 天內，可多次修改重量、比例、基本資料與過敏原，並重新產生及下載標籤；原料清單會在該產品權益期間鎖定。</p>
+          </article>
+          <article class="card">
+            <h3>紅黃綠風險檢查等於正式法規判定嗎？</h3>
+            <p>不等於。主管機關目前草擬方向分為固體食品每 100 公克與液體食品每 100 毫升兩套門檻；NutriTag 現階段以固體食品門檻提供糖、鈉與飽和脂肪的輔助提示，不取代檢驗、法規判定或專業審查。</p>
           </article>
           <article class="card">
             <h3>什麼產品適合先用 NutriTag 試算？</h3>
@@ -990,7 +1329,7 @@
     <section class="final-cta" aria-labelledby="final-title">
       <div class="container">
         <h2 id="final-title">用你的實際配方，開始試算營養標示</h2>
-        <p>不用刷卡，先確認試算流程、標示預覽與輸出格式是否適合你的產品。</p>
+        <p>不用刷卡，先確認試算流程、紅黃綠風險輔助與標示預覽；需要正式 PNG 時，再選適合的輸出方案。</p>
         <a class="button coral" href="https://app.nutri-tag.com">免費開始配方試算</a>
         <small>先用一筆實際配方試算看看，你會更清楚 NutriTag 能省下哪些重複整理與反覆確認的時間。</small>
       </div>
@@ -1000,7 +1339,7 @@
   <footer>
     <div class="footer-row">
       <p>NutriTag 食品營養標示計算工具</p>
-      <p>配方試算、台灣營養標示預覽與圖片輸出</p>
+      <p>配方試算、台灣營養標示預覽與圖片輸出｜<a href="mailto:nutritag.ai@gmail.com">nutritag.ai@gmail.com</a></p>
     </div>
   </footer>
 </body>
