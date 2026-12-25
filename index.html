@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>食品營養標示計算工具｜配方試算與台灣營養標示輸出｜NutriTag</title>
-  <meta name="description" content="NutriTag 協助台灣食品業者用原料重量與配方比例快速試算營養成分、預覽台灣營養標示，並以糖、鈉、飽和脂肪進行紅黃綠風險輔助。每月 3 次免費試算，另有單品、5 件包與 Pro 正式輸出方案。">
+  <meta name="description" content="NutriTag 協助台灣食品業者用原料重量與配方比例快速試算營養成分、預覽台灣營養標示，並以糖、鈉、飽和脂肪進行紅黃綠風險輔助。免註冊、不限次數免費試算，需要正式 PNG 再選單品或 5 件輸出包。">
   <link rel="canonical" href="https://nutri-tag.com/">
   <meta property="og:title" content="食品營養標示計算工具｜配方試算與台灣營養標示輸出｜NutriTag">
-  <meta property="og:description" content="用實際配方快速試算營養成分、預覽營養標示與新品紅黃綠風險；需要正式 PNG 時，再選單品、5 件包或 Pro。">
+  <meta property="og:description" content="用實際配方快速試算營養成分、預覽營養標示與新品紅黃綠風險；免註冊即可試算，需要正式 PNG 時，再選單品或 5 件包。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nutri-tag.com/">
   <meta property="og:image" content="https://nutri-tag.com/hero-demo_pro.jpg">
@@ -345,9 +345,12 @@
       grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
-    .steps-grid,
-    .pricing-grid {
+    .steps-grid {
       grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .pricing-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
     .faq-grid {
@@ -880,8 +883,7 @@
         "offers": [
           { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "TWD" },
           { "@type": "Offer", "name": "單品正式輸出", "price": "149", "priceCurrency": "TWD" },
-          { "@type": "Offer", "name": "5 件輸出包", "price": "399", "priceCurrency": "TWD" },
-          { "@type": "Offer", "name": "Pro", "price": "599", "priceCurrency": "TWD", "priceSpecification": { "@type": "UnitPriceSpecification", "billingDuration": "P1M" } }
+          { "@type": "Offer", "name": "5 件輸出包", "price": "399", "priceCurrency": "TWD" }
         ]
       },
       {
@@ -898,7 +900,7 @@
             "name": "NutriTag 輸出的圖片可以交給設計師使用嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。單品正式輸出、5 件輸出包與 Pro 方案皆可下載營養標示 PNG，適合交給設計師排版、包裝設計與內部確認；正式販售前仍應依產品屬性確認法規與通路要求。"
+              "text": "可以。單品正式輸出與 5 件輸出包皆可下載營養標示 PNG，適合交給設計師排版、包裝設計與內部確認；正式販售前仍應依產品屬性確認法規與通路要求。"
             }
           },
           {
@@ -909,12 +911,12 @@
           {
             "@type": "Question",
             "name": "配方資料會外流嗎？",
-            "acceptedAnswer": { "@type": "Answer", "text": "配方僅供你的帳號試算與標示輸出使用，NutriTag 不會公開或提供第三方使用。" }
+            "acceptedAnswer": { "@type": "Answer", "text": "配方僅供你試算與標示輸出使用，NutriTag 不會公開或提供第三方使用。" }
           },
           {
             "@type": "Question",
-            "name": "Free、單品、5 件包和 Pro 差在哪裡？",
-            "acceptedAnswer": { "@type": "Answer", "text": "Free 每月可免費試算 3 次；單品正式輸出提供 1 個產品額度；5 件輸出包提供 5 個產品額度；Pro 月訂閱則提供無限試算與正式輸出。" }
+            "name": "免費試算、單品和 5 件包差在哪裡？",
+            "acceptedAnswer": { "@type": "Answer", "text": "試算與預覽免註冊、不限次數，預覽圖含浮水印；單品正式輸出提供 1 個產品額度；5 件輸出包提供 5 個產品額度，兩者都可下載無浮水印的正式 PNG。" }
           },
           {
             "@type": "Question",
@@ -963,15 +965,15 @@
             用實際配方，
             <span>快速整理營養標示</span>
           </h1>
-          <p>輸入原料重量與配方比例，NutriTag 協助試算營養成分、預覽台灣常見營養標示，並快速檢查糖、鈉與飽和脂肪的紅黃綠風險。<br>每月可免費試算 3 次；需要正式 PNG 時，再選單品、5 件輸出包或 Pro。</p>
+          <p>輸入原料重量與配方比例，NutriTag 協助試算營養成分、預覽台灣常見營養標示，並快速檢查糖、鈉與飽和脂肪的紅黃綠風險。<br>免註冊、不限次數試算；需要正式 PNG 時，再選單品或 5 件輸出包。</p>
           <div class="hero-actions section-cta">
             <a class="button primary" href="https://app.nutri-tag.com">用我的配方試算看看</a>
             <a class="button secondary" href="#sample-output">先看輸出範例</a>
           </div>
           <ul class="proof-list" aria-label="NutriTag 使用承諾">
-            <li>配方不公開，僅供你的帳號試算使用</li>
-            <li>每月 3 次免費試算，不用刷卡</li>
-            <li>正式輸出可選單品、5 件包或 Pro，不必為偶爾使用而綁定訂閱</li>
+            <li>配方不公開，僅供你試算使用</li>
+            <li>免註冊、不限次數試算，不用刷卡</li>
+            <li>正式輸出可選單品或 5 件包，一次付清，沒有月費</li>
           </ul>
         </div>
         <div class="product-panel" aria-label="NutriTag 產品畫面預覽">
@@ -988,7 +990,7 @@
           <li class="trust-pill">資料來源可使用 TFDA 食品營養成分資料庫，也可新增自訂原料。</li>
           <li class="trust-pill">標示格式依台灣包裝食品常見營養標示版型設計。</li>
           <li class="trust-pill">依目前食品正面營養資訊草擬方向，輔助檢查糖、鈉與飽和脂肪風險。</li>
-          <li class="trust-pill">配方不公開；單品與 5 件包僅保留原料名稱與分類，不保存重量或比例。</li>
+          <li class="trust-pill">配方不公開；單品與 5 件包僅保留原料名稱、分類與標示上的產品資料，不保存重量或比例。</li>
           <li class="trust-pill">特殊宣稱、高風險產品或大型通路需求，建議搭配第三方檢驗或專業確認。</li>
         </ul>
       </div>
@@ -1046,7 +1048,7 @@
 
           <article class="card after">
             <h3>使用 NutriTag：預覽結果更容易確認</h3>
-            <p>系統將試算結果整理成台灣常見營養標示格式；需要正式 PNG 時，可選單品、5 件包或 Pro。</p>
+            <p>系統將試算結果整理成台灣常見營養標示格式；需要正式 PNG 時，可選單品或 5 件包。</p>
           </article>
         </div>
       </div>
@@ -1073,7 +1075,7 @@
           </article>
           <article class="card">
             <h3>4. 預覽或正式輸出</h3>
-            <p>先免費確認內容；需要 PNG 時，再選單品、5 件包或 Pro，交給包裝設計與內部確認。</p>
+            <p>先免費確認內容；需要 PNG 時，再選單品或 5 件包，交給包裝設計與內部確認。</p>
           </article>
         </div>
         <div class="hero-actions section-cta-simple">
@@ -1178,7 +1180,7 @@
           <ul class="outcome-list">
             <li>一份可預覽的台灣常見營養標示格式。</li>
             <li>糖、鈉與飽和脂肪的紅黃綠風險輔助提示。</li>
-            <li>單品、5 件包與 Pro 皆可下載正式 PNG，方便交給設計師排版。</li>
+            <li>單品與 5 件包皆可下載正式 PNG，方便交給設計師排版。</li>
             <li>一套更容易和研發、包裝、工廠與通路確認的標示版本。</li>
           </ul>
                 </div>
@@ -1214,17 +1216,17 @@
       <div class="container">
         <div class="section-head">
           <h2 id="pricing-title">先免費試算，正式輸出再選適合的方式</h2>
-          <p>偶爾做一件產品，不需要被月訂閱綁住；經常開發新品，也有不限次數的 Pro。正式 PNG 下載啟用時才會使用產品額度。</p>
+          <p>試算和預覽不限次數，也不用註冊。只有需要正式 PNG 時才付費，一次付清，沒有月費。正式 PNG 下載啟用時才會使用產品額度。</p>
         </div>
         <div class="pricing-grid">
           <article class="card">
             <p class="plan-kicker">先確認流程</p>
-            <h3>Free 免費試算</h3>
-            <p class="price">NT$0 <small>/ 月</small></p>
+            <h3>免費試算</h3>
+            <p class="price">NT$0</p>
             <p>適合先確認資料、計算流程與標示預覽。</p>
             <ul class="plan-list">
-              <li>每月 3 次免費試算</li>
-              <li>可查看營養標示預覽</li>
+              <li>免註冊、不限次數試算</li>
+              <li>可查看營養標示預覽（含浮水印）</li>
               <li>可查看紅黃綠風險輔助</li>
             </ul>
             <a class="button secondary" href="https://app.nutri-tag.com">免費開始試算</a>
@@ -1233,11 +1235,11 @@
             <p class="plan-kicker">偶爾完成一件產品</p>
             <h3>單品正式輸出</h3>
             <p class="price">NT$149 <small>/ 件</small></p>
-            <p>取得 1 個產品正式輸出額度，不必訂閱。</p>
+            <p>取得 1 個產品正式輸出額度，下載無浮水印 PNG。</p>
             <ul class="plan-list">
-              <li>啟用正式 PNG 時使用 1 點</li>
+              <li>請於購買後 7 天內啟用，逾期未啟用的額度會失效</li>
               <li>啟用後 7 天可多次修改標示</li>
-              <li>7 天內可重複下載產品標籤</li>
+              <li>啟用後 7 天內可重複下載產品標籤</li>
             </ul>
             <a class="button primary" href="https://app.nutri-tag.com">選擇單品輸出</a>
           </article>
@@ -1247,26 +1249,14 @@
             <p class="price">NT$399</p>
             <p>取得 5 個產品正式輸出額度，適合工作室與小型品牌。</p>
             <ul class="plan-list">
-              <li>30 天內可分次啟用 5 個產品</li>
+              <li>購買後 30 天內可分次啟用 5 個產品，逾期未啟用的額度會失效</li>
               <li>每個產品啟用後保留 7 天</li>
               <li>服務內容與單品正式輸出相同</li>
             </ul>
             <a class="button primary" href="https://app.nutri-tag.com">選擇 5 件輸出包</a>
           </article>
-          <article class="card">
-            <p class="plan-kicker">經常開發新品</p>
-            <h3>Pro 月訂閱</h3>
-            <p class="price">NT$599 <small>/ 月</small></p>
-            <p>適合需要持續研發、試算與產出正式標籤的食品業者。</p>
-            <ul class="plan-list">
-              <li>無限試算配方</li>
-              <li>無限正式 PNG 輸出</li>
-              <li>可使用過敏原警語</li>
-            </ul>
-            <a class="button coral" href="https://app.nutri-tag.com">升級 Pro</a>
-          </article>
         </div>
-        <p class="risk-note">單品與 5 件包只保存用來辨認產品的原料名稱與分類，不保存重量、比例或營養微調值；重新載入產品時需再次輸入這些資料。</p>
+        <p class="risk-note">單品與 5 件包只保存原料名稱、分類與標示上的產品資料，不保存重量、比例或營養微調值；重新載入產品時需再次輸入這些資料。</p>
       </div>
     </section>
 
@@ -1274,7 +1264,7 @@
       <div class="container">
         <div class="section-head">
           <h2 id="trial-title">還不確定適不適合？先用一筆實際配方試算看看</h2>
-          <p>不用先整理完整標示，也不用先付費。只要準備一份產品配方，就能用 Free 建立產品，確認 NutriTag 的試算流程、標示預覽與輸出格式是否符合你的需求。</p>
+          <p>不用先整理完整標示，也不用先付費。只要準備一份產品配方，就能直接開始，確認 NutriTag 的試算流程、標示預覽與輸出格式是否符合你的需求。</p>
         </div>
         <div class="hero-actions">
           <a class="button primary" href="https://app.nutri-tag.com">免費開始配方試算</a>
@@ -1296,7 +1286,7 @@
           </article>
           <article class="card">
             <h3>NutriTag 輸出的圖片可以交給設計師使用嗎？</h3>
-            <p>可以。單品正式輸出、5 件輸出包與 Pro 都可下載營養標示 PNG，適合交給設計師排版、包裝設計與內部確認；正式販售前仍應依產品屬性確認法規與通路要求。</p>
+            <p>可以。單品正式輸出與 5 件輸出包都可下載營養標示 PNG，適合交給設計師排版、包裝設計與內部確認；正式販售前仍應依產品屬性確認法規與通路要求。</p>
           </article>
           <article class="card">
             <h3>原料資料來源是什麼？</h3>
@@ -1304,11 +1294,11 @@
           </article>
           <article class="card">
             <h3>配方資料會外流嗎？</h3>
-            <p>配方僅供你的帳號試算與標示輸出使用，NutriTag 不會公開或提供第三方使用。</p>
+            <p>配方僅供你試算與標示輸出使用，NutriTag 不會公開或提供第三方使用。</p>
           </article>
           <article class="card">
-            <h3>Free、單品、5 件包和 Pro 差在哪裡？</h3>
-            <p>Free 每月可免費試算 3 次；單品提供 1 個正式輸出額度；5 件包提供 5 個產品額度；Pro 則適合需要無限試算與正式輸出的使用者。</p>
+            <h3>免費試算、單品和 5 件包差在哪裡？</h3>
+            <p>試算與預覽免註冊、不限次數，預覽圖含浮水印；單品正式輸出提供 1 個產品額度；5 件輸出包提供 5 個產品額度，兩者都可下載無浮水印的正式 PNG。</p>
           </article>
           <article class="card">
             <h3>單品或 5 件包啟用後，可以再修改嗎？</h3>
@@ -1329,7 +1319,7 @@
     <section class="final-cta" aria-labelledby="final-title">
       <div class="container">
         <h2 id="final-title">用你的實際配方，開始試算營養標示</h2>
-        <p>不用刷卡，先確認試算流程、紅黃綠風險輔助與標示預覽；需要正式 PNG 時，再選適合的輸出方案。</p>
+        <p>不用註冊、不用刷卡，先確認試算流程、紅黃綠風險輔助與標示預覽；需要正式 PNG 時，再選適合的輸出方案。</p>
         <a class="button coral" href="https://app.nutri-tag.com">免費開始配方試算</a>
         <small>先用一筆實際配方試算看看，你會更清楚 NutriTag 能省下哪些重複整理與反覆確認的時間。</small>
       </div>
@@ -1346,5 +1336,27 @@
       </p>
     </div>
   </footer>
+
+  <script>
+    // 把來源帶到試算器：優先沿用網址上的 utm，沒有時用前一個網站的網域。
+    (function () {
+      var here = new URLSearchParams(location.search);
+      var referrer = "";
+      try { referrer = new URL(document.referrer).hostname; } catch (e) {}
+      if (referrer === location.hostname) referrer = "";
+      var utm = {
+        utm_source: here.get("utm_source") || referrer || "direct",
+        utm_medium: here.get("utm_medium") || "landing",
+        utm_campaign: here.get("utm_campaign")
+      };
+      document.querySelectorAll('a[href^="https://app.nutri-tag.com"]').forEach(function (link) {
+        var url = new URL(link.href);
+        Object.keys(utm).forEach(function (key) {
+          if (utm[key]) url.searchParams.set(key, utm[key]);
+        });
+        link.href = url.toString();
+      });
+    })();
+  </script>
 </body>
 </html>
