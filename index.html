@@ -951,7 +951,7 @@
         <a href="#pricing">方案價格</a>
         <a href="#sample-output">輸出範例</a>
         <a href="#faq">FAQ</a>
-        <a class="button primary" href="https://app.nutri-tag.com">免費試算</a>
+        <a class="button primary" href="/label/">免費試算</a>
       </div>
     </nav>
   </header>
@@ -967,7 +967,7 @@
           </h1>
           <p>輸入原料重量與配方比例，NutriTag 協助試算營養成分、預覽台灣常見營養標示，並快速檢查糖、鈉與飽和脂肪的紅黃綠風險。<br>免註冊、不限次數試算；需要正式 PNG 時，再選單品或 5 件輸出包。</p>
           <div class="hero-actions section-cta">
-            <a class="button primary" href="https://app.nutri-tag.com">用我的配方試算看看</a>
+            <a class="button primary" href="/label/">用我的配方試算看看</a>
             <a class="button secondary" href="#sample-output">先看輸出範例</a>
           </div>
           <ul class="proof-list" aria-label="NutriTag 使用承諾">
@@ -1027,7 +1027,7 @@
         </div>
 
         <div class="hero-actions section-cta">
-          <a class="button primary" href="https://app.nutri-tag.com">用我的配方試算看看</a>
+          <a class="button primary" href="/label/">用我的配方試算看看</a>
         </div>
 
         <div class="split-grid">
@@ -1079,7 +1079,7 @@
           </article>
         </div>
         <div class="hero-actions section-cta-simple">
-          <a class="button primary" href="https://app.nutri-tag.com">免費開始配方試算</a>
+          <a class="button primary" href="/label/">免費開始配方試算</a>
         </div>
       </div>
     </section>
@@ -1229,7 +1229,7 @@
               <li>可查看營養標示預覽（含浮水印）</li>
               <li>可查看紅黃綠風險輔助</li>
             </ul>
-            <a class="button secondary" href="https://app.nutri-tag.com">免費開始試算</a>
+            <a class="button secondary" href="/label/">免費開始試算</a>
           </article>
           <article class="card">
             <p class="plan-kicker">偶爾完成一件產品</p>
@@ -1241,7 +1241,7 @@
               <li>啟用後 7 天可多次修改標示</li>
               <li>啟用後 7 天內可重複下載產品標籤</li>
             </ul>
-            <a class="button primary" href="https://app.nutri-tag.com">選擇單品輸出</a>
+            <a class="button primary" href="/label/">選擇單品輸出</a>
           </article>
           <article class="card plan-featured">
             <p class="plan-kicker">少量新品更划算</p>
@@ -1253,7 +1253,7 @@
               <li>每個產品啟用後保留 7 天</li>
               <li>服務內容與單品正式輸出相同</li>
             </ul>
-            <a class="button primary" href="https://app.nutri-tag.com">選擇 5 件輸出包</a>
+            <a class="button primary" href="/label/">選擇 5 件輸出包</a>
           </article>
         </div>
         <p class="risk-note">單品與 5 件包只保存原料名稱、分類與標示上的產品資料，不保存重量、比例或營養微調值；重新載入產品時需再次輸入這些資料。</p>
@@ -1267,7 +1267,7 @@
           <p>不用先整理完整標示，也不用先付費。只要準備一份產品配方，就能直接開始，確認 NutriTag 的試算流程、標示預覽與輸出格式是否符合你的需求。</p>
         </div>
         <div class="hero-actions">
-          <a class="button primary" href="https://app.nutri-tag.com">免費開始配方試算</a>
+          <a class="button primary" href="/label/">免費開始配方試算</a>
           <a class="button secondary" href="#faq">先看常見問題</a>
         </div>
       </div>
@@ -1320,7 +1320,7 @@
       <div class="container">
         <h2 id="final-title">用你的實際配方，開始試算營養標示</h2>
         <p>不用註冊、不用刷卡，先確認試算流程、紅黃綠風險輔助與標示預覽；需要正式 PNG 時，再選適合的輸出方案。</p>
-        <a class="button coral" href="https://app.nutri-tag.com">免費開始配方試算</a>
+        <a class="button coral" href="/label/">免費開始配方試算</a>
         <small>先用一筆實際配方試算看看，你會更清楚 NutriTag 能省下哪些重複整理與反覆確認的時間。</small>
       </div>
     </section>
@@ -1349,7 +1349,7 @@
         utm_medium: here.get("utm_medium") || "landing",
         utm_campaign: here.get("utm_campaign")
       };
-      document.querySelectorAll('a[href^="https://app.nutri-tag.com"]').forEach(function (link) {
+      document.querySelectorAll('a[href^="/label/"]').forEach(function (link) {
         var url = new URL(link.href);
         Object.keys(utm).forEach(function (key) {
           if (utm[key]) url.searchParams.set(key, utm[key]);
